@@ -133,7 +133,7 @@
                 "open_issues": 84,
                 "owner": "Netflix",
                 "repo": "security_monkey",
-                "stars": 4363,
+                "stars": 4362,
                 "topics": [
                   "aws",
                   "aws-ec2",
@@ -303,8 +303,8 @@
                 "id": 271888852,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-24T17:19:18Z",
-                "open_issues": 42,
+                "last_commit": "2026-11-29T00:06:30Z",
+                "open_issues": 40,
                 "owner": "aws-cloudformation",
                 "repo": "cloudformation-guard",
                 "stars": 1396,
@@ -338,7 +338,7 @@
                 "open_issues": 345,
                 "owner": "Checkmarx",
                 "repo": "kics",
-                "stars": 2754,
+                "stars": 2753,
                 "topics": [
                   "appsec",
                   "cloudnative",
@@ -443,7 +443,7 @@
                 "open_issues": 8,
                 "owner": "bridgecrewio",
                 "repo": "yor",
-                "stars": 932,
+                "stars": 931,
                 "topics": [
                   "cloud",
                   "cloudformation",
@@ -503,7 +503,7 @@
                 "open_issues": 131,
                 "owner": "awslabs",
                 "repo": "git-secrets",
-                "stars": 13451,
+                "stars": 13450,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:19:26.018Z"
@@ -557,7 +557,7 @@
                 "open_issues": 33,
                 "owner": "eth0izzle",
                 "repo": "shhgit",
-                "stars": 3993,
+                "stars": 3995,
                 "topics": [
                   "cyint",
                   "github",
@@ -595,7 +595,7 @@
                 "open_issues": 65,
                 "owner": "quay",
                 "repo": "clair",
-                "stars": 11103,
+                "stars": 11104,
                 "topics": [
                   "clair",
                   "containers",
@@ -677,11 +677,11 @@
                 "id": 395283401,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T15:00:05Z",
+                "last_commit": "2026-11-29T08:19:33Z",
                 "open_issues": 130,
                 "owner": "kubescape",
                 "repo": "kubescape",
-                "stars": 12001,
+                "stars": 12004,
                 "topics": [
                   "best-practice",
                   "devops",
@@ -745,8 +745,8 @@
                 "id": 497513024,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T10:18:50Z",
-                "open_issues": 59,
+                "last_commit": "2026-11-28T14:39:38Z",
+                "open_issues": 57,
                 "owner": "awslabs",
                 "repo": "automated-security-helper",
                 "stars": 719,
@@ -804,7 +804,7 @@
                 "open_issues": 5,
                 "owner": "gruntwork-io",
                 "repo": "cloud-nuke",
-                "stars": 3194,
+                "stars": 3195,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:19:26.018Z"
@@ -825,7 +825,7 @@
                 "open_issues": 174,
                 "owner": "cloudquery",
                 "repo": "cloudquery",
-                "stars": 6566,
+                "stars": 6564,
                 "topics": [
                   "airbyte",
                   "attack-surface-management",
@@ -896,11 +896,11 @@
                 "id": 169108858,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T09:06:43Z",
-                "open_issues": 782,
+                "last_commit": "2026-11-29T00:18:45Z",
+                "open_issues": 783,
                 "owner": "kyverno",
                 "repo": "kyverno",
-                "stars": 8387,
+                "stars": 8389,
                 "topics": [
                   "compliance",
                   "governance",
@@ -924,10 +924,10 @@
                 "language": "Go",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-25T22:14:15Z",
-                "open_issues": 197,
+                "open_issues": 198,
                 "owner": "open-policy-agent",
                 "repo": "gatekeeper",
-                "stars": 4304,
+                "stars": 4305,
                 "topics": [
                   "admission",
                   "cncf",
@@ -964,10 +964,10 @@
                 "language": "Go",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-25T21:42:05Z",
-                "open_issues": 149,
+                "open_issues": 151,
                 "owner": "sigstore",
                 "repo": "cosign",
-                "stars": 6485,
+                "stars": 6487,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:19:26.018Z"
@@ -985,10 +985,10 @@
                 "language": "Go",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T15:36:47Z",
-                "open_issues": 480,
+                "open_issues": 481,
                 "owner": "anchore",
                 "repo": "grype",
-                "stars": 13363,
+                "stars": 13369,
                 "topics": [
                   "container-image",
                   "containers",
@@ -1021,11 +1021,11 @@
                 "id": 565629124,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T20:57:20Z",
+                "last_commit": "2026-11-28T20:56:56Z",
                 "open_issues": 122,
                 "owner": "google",
                 "repo": "osv-scanner",
-                "stars": 11649,
+                "stars": 11654,
                 "topics": [
                   "scanner",
                   "security-audit",
@@ -1048,10 +1048,10 @@
                 "language": "Go",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T13:31:24Z",
-                "open_issues": 771,
+                "open_issues": 772,
                 "owner": "anchore",
                 "repo": "syft",
-                "stars": 9985,
+                "stars": 9990,
                 "topics": [
                   "containers",
                   "cyclonedx",
@@ -1088,10 +1088,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-28T05:42:41Z",
-                "open_issues": 194,
+                "open_issues": 197,
                 "owner": "cartography-cncf",
                 "repo": "cartography",
-                "stars": 4208,
+                "stars": 4211,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:19:26.018Z"
@@ -1140,7 +1140,7 @@
                 "open_issues": 18,
                 "owner": "RhinoSecurityLabs",
                 "repo": "cloudgoat",
-                "stars": 3803,
+                "stars": 3804,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:19:26.018Z"
@@ -1161,7 +1161,7 @@
                 "open_issues": 33,
                 "owner": "salesforce",
                 "repo": "cloudsplaining",
-                "stars": 2262,
+                "stars": 2263,
                 "topics": [
                   "aws",
                   "aws-iam",
@@ -1209,7 +1209,7 @@
                 "id": 268601916,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T08:41:38Z",
+                "last_commit": "2026-11-29T08:52:10Z",
                 "open_issues": 4,
                 "owner": "udondan",
                 "repo": "iam-floyd",
@@ -1270,7 +1270,7 @@
                 "open_issues": 39,
                 "owner": "RhinoSecurityLabs",
                 "repo": "pacu",
-                "stars": 5404,
+                "stars": 5403,
                 "topics": [
                   "aws",
                   "aws-security",
@@ -1297,7 +1297,7 @@
                 "open_issues": 54,
                 "owner": "duo-labs",
                 "repo": "parliament",
-                "stars": 1127,
+                "stars": 1128,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:19:26.018Z"
@@ -1397,7 +1397,7 @@
                 "open_issues": 15,
                 "owner": "dirkjanm",
                 "repo": "ROADtools",
-                "stars": 2780,
+                "stars": 2781,
                 "topics": [
                   "azure-active-directory",
                   "azuread",
@@ -1455,7 +1455,7 @@
                 "open_issues": 66,
                 "owner": "DataDog",
                 "repo": "stratus-red-team",
-                "stars": 2460,
+                "stars": 2462,
                 "topics": [
                   "adversary-emulation",
                   "aws",
@@ -1484,7 +1484,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T10:19:56.443Z",
+    "last_updated": "2026-11-29T10:18:06.331Z",
     "original_repository_info": {
       "archived": false,
       "description": "Schema-driven awesome list of cloud security guardrails powering cloudguardrail.com/tools",
